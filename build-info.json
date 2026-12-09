@@ -1,0 +1,11 @@
+{
+  "desktopVersion": "2.10.1",
+  "webVersion": "2026.12.08-2",
+  "assetRevision": "20261208-expressturn-2",
+  "createdAt": "2026-12-09T00:57:14Z",
+  "source": "ExpressTURN Call Relay",
+  "nativeBridge": 1,
+  "mobileRevision": 2026120802,
+  "nativeBinaryChanged": false,
+  "nativeSourceChanged": false
+}
