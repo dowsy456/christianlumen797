@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+    namespace 'app.chat.mobile'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig { applicationId 'app.chat.mobile'; minSdk 26; targetSdk 35 }
+    sourceSets { main { manifest.srcFile 'AndroidManifest.xml'; java.srcDirs = ['src']; res.srcDirs = ['res'] } }
+    buildTypes { release { minifyEnabled false } }
+}
+dependencies { implementation 'com.google.firebase:firebase-messaging:24.1.0' }

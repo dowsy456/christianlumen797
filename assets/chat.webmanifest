@@ -1,0 +1,16 @@
+{
+  "id": "../index.html",
+  "name": "Chat App",
+  "short_name": "Chat App",
+  "start_url": "../index.html",
+  "scope": "../",
+  "display": "standalone",
+  "icons": [
+    {"src":"app-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"app-512.png","sizes":"512x512","type":"image/png"}
+  ],
+  "share_target": {
+    "action": "../share-inbox", "method": "POST", "enctype": "multipart/form-data",
+    "params": {"title":"title","text":"text","url":"url","files":[{"name":"photos","accept":["image/*"]}]}
+  }
+}

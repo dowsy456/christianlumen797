@@ -1,0 +1,15 @@
+{
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "calendar",
+      "runtime": "nodejs24"
+    }
+  ],
+  "firestore": [
+    {
+      "database": "chat-alerts",
+      "rules": "alerts.firestore.rules"
+    }
+  ]
+}
